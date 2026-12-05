@@ -1,0 +1,17 @@
+{
+  "name": "aipi-openai-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/express": "latest",
+    "@modelcontextprotocol/node": "latest",
+    "@modelcontextprotocol/server": "latest",
+    "express": "latest",
+    "openai": "latest",
+    "zod": "latest"
+  }
+}
